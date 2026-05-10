@@ -1,0 +1,8 @@
+[
+  {
+    "bill_id": 1,
+    "statement_line_ref": "TechCorp Solutions Inv-1001",
+    "confidence": 1.0,
+    "reason": "Exact match on amount (1500.0), vendor name 'TechCorp Solutions', and invoice reference 'INV-1001' found in the statement description."
+  }
+]
